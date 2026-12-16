@@ -1,0 +1,20 @@
+    Bitmap scan
+    Cardinality estimation
+    Cost-based optimization
+    Execution statistics
+    Hash join
+    Index seek
+    Index-only scan
+    Join elimination
+    Nested loop join
+    Parallel query
+    Parameter sniffing
+    Plan regression
+    Projection pushdown
+    Query hint
+    Query materialization
+    Query selectivity
+    Sargable predicate
+    Sort-merge join
+    Subquery unnesting
+    Table statistics

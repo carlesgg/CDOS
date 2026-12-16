@@ -1,0 +1,19 @@
+    Access invitation
+    Collaborative editing
+    Comment thread
+    Concurrent editing
+    Conflict marker
+    Document locking
+    Document versioning
+    Inline comment
+    Mention
+    Merge resolution
+    Notification preference
+    Offline editing
+    Operational transformation
+    Optimistic replication
+    Presence indicator
+    Revision history
+    Shared cursor
+    Shared link
+    Shared workspace

@@ -1,0 +1,21 @@
+    Context carryover
+    Conversation repair
+    Conversational context
+    Conversational interface
+    Conversational turn
+    Dialogue management
+    Disambiguation prompt
+    Dwell selection
+    Dwell time
+    Fallback response
+    Freehand interaction
+    Gesture feedback
+    Gesture vocabulary
+    Multimodal interaction
+    Pinch gesture
+    Spatial gesture
+    Speech command
+    Touchless interaction
+    Turn taking
+    Voice control
+    Voice user interface
